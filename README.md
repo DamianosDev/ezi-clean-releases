@@ -20,6 +20,8 @@ The pictures show invented sample data.
 - **Ask AI:** a conversation about your disk with Claude or Codex through your subscription, a local model in Ollama, or your own API key for Anthropic, OpenAI, Gemini or OpenRouter. Write once what every AI should respect, for example the language of its answers.
 - **Updates:** tells you about a new version and installs it when you ask.
 - **First mate:** one of eight animals shows what the app is doing. There are five themes.
+- **Adventure film:** a cleanup of 10 GB or more becomes a battle in 3D that shows what is really cleaned. Choose 3D, simple or off in Settings.
+- **Trash:** lists what went there by cleanup, and puts one item or a whole cleanup back.
 
 ![The first mate searches the ship's hold while a scan reads sizes](images/scan.jpg)
 
@@ -30,7 +32,7 @@ The pictures show invented sample data.
 - Memory, settings, credentials and skills of AI agents are never offered.
 - When a check fails, the item is kept.
 
-Caches and builds are deleted for good, because your tools make them again. The app shows what is deleted and what goes to the Trash before you confirm.
+Caches and builds are deleted for good, because your tools make them again. To be able to put them back, turn on **Move everything to the Trash first** in Settings. The app shows what is deleted and what goes to the Trash before you confirm.
 
 ## Privacy
 
