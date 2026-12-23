@@ -2,7 +2,9 @@
 
 A macOS app that finds what AI coding agents, builds and tests leave on your Mac, explains each item, and cleans only what you confirm.
 
-**[Download the latest version](https://github.com/DamianosDev/ezi-clean-releases/releases/latest)**
+**[Download the latest version for macOS](https://github.com/DamianosDev/ezi-clean-releases/releases/latest)**
+
+For Windows and Linux there is a [preview](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.4.0-preview.1). Its page says how to install it and what was not tried yet.
 
 ![The Clean up page after a scan, with a ring chart, the first mate and one large button](images/clean-up.jpg)
 
@@ -14,6 +16,8 @@ The pictures show invented sample data.
 - **Apps:** uninstalls apps with their data, and finds data of apps that are gone.
 - **Running now:** quits apps and stops forgotten dev servers.
 - **Startup items and large files:** switches background items and finds files over 300 MB, including exact copies.
+- **Keys and backups:** shows where keys, password files and backups lie and which ones are at risk. It never opens or deletes them.
+- **Advice for your agents:** instructions to copy, so that AI agents leave less behind.
 - **Ask AI:** a conversation about your disk with Claude or Codex through your subscription, a local model in Ollama, or your own API key for Anthropic, OpenAI, Gemini or OpenRouter.
 - **Updates:** tells you about a new version and installs it when you ask.
 - **First mate:** one of eight animals shows what the app is doing. There are five themes.
@@ -37,7 +41,7 @@ Caches and builds are deleted for good, because your tools make them again. The 
 - API keys are kept in the macOS Keychain.
 - The AI has no tools. It cannot select or delete anything.
 
-## Install
+## Install on a Mac
 
 Requires a Mac with Apple silicon and macOS 13 or later.
 
