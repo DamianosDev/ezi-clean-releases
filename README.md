@@ -1,10 +1,8 @@
 # Ezi Clean
 
-A macOS app that finds what AI coding agents, builds and tests leave on your Mac, explains each item, and cleans only what you confirm.
+An app for macOS, Windows and Linux that finds what AI coding agents, builds and tests leave on your computer, explains each item, and cleans only what you confirm.
 
-**[Download the latest version for macOS](https://github.com/DamianosDev/ezi-clean-releases/releases/latest)**
-
-For Windows and Linux there is a [preview](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.4.0-preview.1). Its page says how to install it and what was not tried yet.
+**[Download the latest version](https://github.com/DamianosDev/ezi-clean-releases/releases/latest)**
 
 ![The Clean up page after a scan, with a ring chart, the first mate and one large button](images/clean-up.jpg)
 
@@ -38,8 +36,8 @@ Caches and builds are deleted for good, because your tools make them again. The 
 
 - Once a day the app asks GitHub which version is the newest. It sends nothing about you or your files, and you can turn it off in Settings.
 - An AI is asked only when you ask it. You choose what it may know: sizes from the scan, names and paths of unknown folders, or nothing. The app shows the exact text first. File contents are never sent.
-- With a model in Ollama, nothing leaves your Mac.
-- API keys are kept in the macOS Keychain.
+- With a model in Ollama, nothing leaves your computer.
+- API keys are kept in the Keychain of macOS, the Credential Manager of Windows or the keyring of Linux.
 - The AI has no tools. It cannot select or delete anything.
 
 ## Install on a Mac
@@ -54,13 +52,33 @@ The app is signed with a Developer ID and notarized by Apple. **Full Disk Access
 
 Version 0.1.1 cannot update itself. Download the newest version once, and later ones install from the app.
 
-To check the download, compare it with the `.sha256` file of the release:
-
-```sh
-shasum -a 256 -c Ezi-Clean-*.zip.sha256
-```
-
 To remove the app, delete it and the folder `~/Library/Application Support/ezi-clean`.
+
+## Install on Windows
+
+For 64-bit Windows 11. Windows 10 should work but was not tried.
+
+1. Download the file that ends in `windows-x64-setup.exe` from the [latest release](https://github.com/DamianosDev/ezi-clean-releases/releases/latest) and open it.
+2. The installer has no Windows certificate, so Windows may show **Windows protected your PC**. Choose **More info**, then **Run anyway**. To be sure first, check the download as described below.
+
+It installs for your account only and downloads WebView2 from Microsoft when that is missing. Uninstalling leaves settings and history in `%LOCALAPPDATA%\ezi-clean`.
+
+## Install on Linux
+
+For 64-bit x86 with glibc 2.35 or newer, such as Ubuntu 22.04 or Debian 12. Choose one from the [latest release](https://github.com/DamianosDev/ezi-clean-releases/releases/latest):
+
+- **AppImage:** make it executable with `chmod +x Ezi-Clean-*.AppImage`, then open it. It updates itself.
+- **Debian package:** `sudo apt install ./Ezi-Clean-*.deb`. For an update, install the new package.
+
+The tray icon, notifications and saved API keys were not tried on a real Linux desktop yet.
+
+## Check the Download
+
+Compare it with the `.sha256` file next to it in the release:
+
+- **Mac:** `shasum -a 256 -c Ezi-Clean-*.sha256`
+- **Windows**, in PowerShell: `Get-FileHash .\Ezi-Clean-*-setup.exe`
+- **Linux:** `sha256sum -c Ezi-Clean-*.sha256`
 
 ## Help
 
