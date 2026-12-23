@@ -14,6 +14,8 @@ The pictures show invented sample data.
 - **Apps:** uninstalls apps with their data, and finds data of apps that are gone.
 - **Running now:** quits apps and stops forgotten dev servers.
 - **Startup items and large files:** switches background items and finds files over 300 MB, including exact copies.
+- **Ask AI:** a conversation about your disk with Claude or Codex through your subscription, a local model in Ollama, or your own API key for Anthropic, OpenAI, Gemini or OpenRouter.
+- **Updates:** tells you about a new version and installs it when you ask.
 - **First mate:** one of eight animals shows what the app is doing. There are five themes.
 
 ![The first mate searches the ship's hold while a scan reads sizes](images/scan.jpg)
@@ -29,7 +31,11 @@ Caches and builds are deleted for good, because your tools make them again. The 
 
 ## Privacy
 
-The app sends nothing by itself. If you ask it to explain unknown folders, it uses the `claude` command on your Mac and sends their paths, names, sizes, ages and file types, never file contents. You can turn this off in Settings.
+- Once a day the app asks GitHub which version is the newest. It sends nothing about you or your files, and you can turn it off in Settings.
+- An AI is asked only when you ask it. You choose what it may know: sizes from the scan, names and paths of unknown folders, or nothing. The app shows the exact text first. File contents are never sent.
+- With a model in Ollama, nothing leaves your Mac.
+- API keys are kept in the macOS Keychain.
+- The AI has no tools. It cannot select or delete anything.
 
 ## Install
 
@@ -40,6 +46,8 @@ Requires a Mac with Apple silicon and macOS 13 or later.
 3. Open the app. macOS asks once whether to open an app from the internet.
 
 The app is signed with a Developer ID and notarized by Apple. **Full Disk Access** is optional and only needed to put items back from the Trash.
+
+Version 0.1.1 cannot update itself. Download the newest version once, and later ones install from the app.
 
 To check the download, compare it with the `.sha256` file of the release:
 
