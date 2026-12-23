@@ -18,7 +18,8 @@ The pictures show invented sample data.
 - **Startup items and large files:** switches background items and finds files over 300 MB, including exact copies.
 - **Keys and backups:** shows where keys, password files and backups lie and which ones are at risk. It never opens or deletes them.
 - **Advice for your agents:** instructions to copy, so that AI agents leave less behind.
-- **Ask AI:** a conversation about your disk with Claude or Codex through your subscription, a local model in Ollama, or your own API key for Anthropic, OpenAI, Gemini or OpenRouter.
+- **Folders to skip:** choose folders that are never scanned, listed or cleaned.
+- **Ask AI:** a conversation about your disk with Claude or Codex through your subscription, a local model in Ollama, or your own API key for Anthropic, OpenAI, Gemini or OpenRouter. Write once what every AI should respect, for example the language of its answers.
 - **Updates:** tells you about a new version and installs it when you ask.
 - **First mate:** one of eight animals shows what the app is doing. There are five themes.
 
