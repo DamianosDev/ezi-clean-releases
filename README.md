@@ -8,7 +8,7 @@ An app for macOS, Windows and Linux that finds what AI coding agents, builds and
 
 The pictures show invented sample data.
 
-Version 0.7.0 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.6.0](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.6.0) there.
+Version 0.7.1 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.6.0](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.6.0) there.
 
 ## What It Does
 
@@ -55,7 +55,7 @@ Requires a Mac with Apple silicon and macOS 13 or later.
 2. Move **Ezi Clean** to the Applications folder.
 3. Open the app. macOS asks once whether to open an app from the internet.
 
-The app is signed with a Developer ID and notarized by Apple. **Full Disk Access** is optional and only needed to put items back from the Trash.
+The app is signed with a Developer ID and notarized by Apple. **Full Disk Access** is optional and only needed to move data of sandboxed apps, which macOS protects, and to put items back from the Trash.
 
 Version 0.1.1 cannot update itself. Download the newest version once, and later ones install from the app.
 
