@@ -8,11 +8,11 @@ An app for macOS, Windows and Linux that finds what AI coding agents, builds and
 
 The pictures show invented sample data.
 
-Version 0.7.1 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.6.0](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.6.0) there.
+Version 0.7.2 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.6.0](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.6.0) there.
 
 ## What It Does
 
-- **Clean up:** finds leftovers of AI agents, builds, tests and shared caches. Low-risk items that nothing uses are ticked for you; everything else is your choice.
+- **Clean up:** finds leftovers of AI agents, builds and tests, caches of tools, browsers and apps, AI models, older versions of tools, device backups and more. Low-risk items that nothing uses are ticked for you; everything else is your choice.
 - **Apps:** uninstalls apps with their data, and finds data of apps that are gone.
 - **Running now:** quits apps and stops forgotten dev servers.
 - **App monitor:** shows for an app that you choose where it connects, what starts it by itself and what its program can do. **Block internet** cuts that app off while the others stay online.
@@ -32,9 +32,10 @@ Version 0.7.1 is out for the Mac. Its Windows and Linux versions follow; until t
 ## Safety
 
 - A scan only reads. Nothing is removed before you confirm the list.
-- Every item is checked again right before it is cleaned. Anything in use, uncommitted or unpushed is kept.
+- Every item is checked again right before it is cleaned. Anything in use is kept.
+- Uncommitted or unpushed work is kept too, unless you choose **Clean anyway** for that item. It then goes to the Trash, so you can put it back.
 - Memory, settings, credentials and skills of AI agents are never offered.
-- When a check fails, the item is kept.
+- When a check finds something new, the item is kept.
 
 Caches and builds are deleted for good, because your tools make them again. To be able to put them back, turn on **Move everything to the Trash first** in Settings. The app shows what is deleted and what goes to the Trash before you confirm.
 
