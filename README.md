@@ -8,7 +8,7 @@ An app for macOS, Windows and Linux that finds what AI coding agents, builds and
 
 The pictures show invented sample data.
 
-Version 0.7.3 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.7.2](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.7.2) there.
+Version 0.7.3 is out for macOS, Windows and Linux.
 
 ## What It Does
 
