@@ -14,7 +14,7 @@ Version 0.8.0 is out for the Mac. Its Windows and Linux versions follow; until t
 
 - **Clean up:** finds leftovers of AI agents, builds and tests, caches of tools, browsers and apps, AI models, older versions of tools, device backups and more. Low-risk items that nothing uses are ticked for you; everything else is your choice.
 - **Apps:** uninstalls apps with their data, and finds data of apps that are gone.
-- **Command-line tools (new in 0.8.0):** lists what package managers installed and each version of Node, Python and other languages, says what needs each tool, and shows the command that uninstalls it.
+- **Command-line tools (Mac, new in 0.8.0):** lists what package managers installed and each version of Node, Python and other languages, says what needs each tool, and shows the command that uninstalls it.
 - **Running now:** quits apps and stops forgotten dev servers.
 - **App monitor:** shows for an app that you choose where it connects, what starts it by itself and what its program can do. **Block internet** cuts that app off while the others stay online.
 - **Isolation (Mac):** closes a suspicious app and starts it again where it cannot read your files or passwords, and shows what it sends.
