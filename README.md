@@ -8,8 +8,6 @@ An app for macOS, Windows and Linux that finds what AI coding agents, builds and
 
 The pictures show invented sample data.
 
-Version 0.8.1 is out for the Mac. Its Windows and Linux versions follow; until then, use [0.7.3](https://github.com/DamianosDev/ezi-clean-releases/releases/tag/v0.7.3) there.
-
 ## What It Does
 
 - **Clean up:** finds leftovers of AI agents, builds and tests, caches of tools, browsers and apps, AI models, older versions of tools, device backups and more. Low-risk items that nothing uses are ticked for you; everything else is your choice.
